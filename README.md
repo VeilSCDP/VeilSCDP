@@ -1,4 +1,3 @@
-## Hi there 👋
 
 <!--
 **VeilSCDP/VeilSCDP** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +13,11 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+### hey i'm Veil!!
+
+I'm a computer science Student! And i love  pixel-art. timers that feel like timebombs break my brain so i'm mostly making cozy local-first stuff for me and for you. (for nowww new stuff will come lolol)
+
+- building **SproutDesk** ([sproutdesk.me](https://sproutdesk.me)) — 16-bit windowsill timer, no accounts or paywalls
+- usually messing with TypeScript, React, Bun, Vite, Cloudflare Workers
+- into Omori vibes, rain noise, white cats that purr, keeping things free + optional meow tip jar on [Ko-fi](https://ko-fi.com/veilscdp)
+- X: `@VeilXOXOyay` · Reddit: `u/Significant_Mine_560`
