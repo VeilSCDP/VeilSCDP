@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 -->
 ### hey i'm Veil!!
 
-I'm a computer science Student! And i love  pixel-art. timers that feel like timebombs break my brain so i'm mostly making cozy local-first stuff for me and for you. (for nowww new stuff will come lolol)
+I'm a computer science student! And i love  pixel-art. timers that feel like timebombs break my brain so i'm mostly making cozy local-first stuff for me and for you. (for nowww new stuff will come lolol)
 
 - building **SproutDesk** ([sproutdesk.me](https://sproutdesk.me)) — 16-bit windowsill timer, no accounts or paywalls
 - usually messing with TypeScript, React, Bun, Vite, Cloudflare Workers
